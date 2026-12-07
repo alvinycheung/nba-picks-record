@@ -1,0 +1,291 @@
+{
+ "dates": [
+  "2026-12-07",
+  "2026-12-08"
+ ],
+ "decisions": {
+  "BET": "paper bet placed",
+  "NOT_SCORED": "no projection yet",
+  "NO_BET": "scored, edge found, confidence too low",
+  "NO_PICK": "scored, no head edge under the policy"
+ },
+ "games": [
+  {
+   "away": "MIA",
+   "date": "2026-12-07",
+   "decision": "NO_PICK",
+   "game_id": "0022601212",
+   "home": "IND",
+   "market": {
+    "ML": {
+     "away_line": null,
+     "away_price": 119,
+     "book": "pinnacle",
+     "home_line": null,
+     "home_price": -134,
+     "ts": "2026-12-07T19:45:06Z"
+    },
+    "SPREAD": {
+     "away_line": 2.0,
+     "away_price": 100,
+     "book": "pinnacle",
+     "home_line": -2.0,
+     "home_price": -112,
+     "ts": "2026-12-07T19:45:06Z"
+    }
+   },
+   "pick": null,
+   "projection": {
+    "as_of_ts": "2026-12-07T23:00:00Z",
+    "exp_margin": 2.3006640433275876,
+    "margin_sd": 18.21126700247709,
+    "model_version": "heads-1c3e6e788e",
+    "p_cover_home": 0.4956333651473166,
+    "p_home_win": 0.5621580248231541
+   },
+   "status": "SCHEDULED",
+   "tip_utc": "2026-12-08T00:00:00Z"
+  },
+  {
+   "away": "CHA",
+   "date": "2026-12-07",
+   "decision": "NO_PICK",
+   "game_id": "0022601213",
+   "home": "TOR",
+   "market": {
+    "ML": {
+     "away_line": null,
+     "away_price": 208,
+     "book": "pinnacle",
+     "home_line": null,
+     "home_price": -244,
+     "ts": "2026-12-07T19:45:06Z"
+    },
+    "SPREAD": {
+     "away_line": 6.0,
+     "away_price": 101,
+     "book": "pinnacle",
+     "home_line": -6.0,
+     "home_price": -113,
+     "ts": "2026-12-07T19:45:06Z"
+    }
+   },
+   "pick": null,
+   "projection": {
+    "as_of_ts": "2026-12-07T23:30:00Z",
+    "exp_margin": 6.100721420030091,
+    "margin_sd": 18.21126700247709,
+    "model_version": "heads-1c3e6e788e",
+    "p_cover_home": 0.4912539667632167,
+    "p_home_win": 0.6695368728307893
+   },
+   "status": "SCHEDULED",
+   "tip_utc": "2026-12-08T00:30:00Z"
+  },
+  {
+   "away": "BKN",
+   "date": "2026-12-07",
+   "decision": "NO_PICK",
+   "game_id": "0022601214",
+   "home": "CHI",
+   "market": {
+    "ML": {
+     "away_line": null,
+     "away_price": 130,
+     "book": "pinnacle",
+     "home_line": null,
+     "home_price": -144,
+     "ts": "2026-12-07T19:45:06Z"
+    },
+    "SPREAD": {
+     "away_line": 3.0,
+     "away_price": -107,
+     "book": "pinnacle",
+     "home_line": -3.0,
+     "home_price": -103,
+     "ts": "2026-12-07T19:45:06Z"
+    }
+   },
+   "pick": null,
+   "projection": {
+    "as_of_ts": "2026-12-08T00:00:00Z",
+    "exp_margin": 2.9547148092264695,
+    "margin_sd": 18.21126700247709,
+    "model_version": "heads-1c3e6e788e",
+    "p_cover_home": 0.4989861346576108,
+    "p_home_win": 0.5782605402109559
+   },
+   "status": "SCHEDULED",
+   "tip_utc": "2026-12-08T01:00:00Z"
+  },
+  {
+   "away": "GSW",
+   "date": "2026-12-07",
+   "decision": "NO_PICK",
+   "game_id": "0022601215",
+   "home": "NOP",
+   "market": {
+    "ML": {
+     "away_line": null,
+     "away_price": -153,
+     "book": "pinnacle",
+     "home_line": null,
+     "home_price": 137,
+     "ts": "2026-12-07T19:45:06Z"
+    },
+    "SPREAD": {
+     "away_line": -3.0,
+     "away_price": -110,
+     "book": "pinnacle",
+     "home_line": 3.0,
+     "home_price": 100,
+     "ts": "2026-12-07T19:45:06Z"
+    }
+   },
+   "pick": null,
+   "projection": {
+    "as_of_ts": "2026-12-08T00:00:00Z",
+    "exp_margin": -3.3607890221429266,
+    "margin_sd": 18.21126700247709,
+    "model_version": "heads-1c3e6e788e",
+    "p_cover_home": 0.5030495738754951,
+    "p_home_win": 0.4033619888590358
+   },
+   "status": "SCHEDULED",
+   "tip_utc": "2026-12-08T01:00:00Z"
+  },
+  {
+   "away": "BOS",
+   "date": "2026-12-08",
+   "decision": "NO_PICK",
+   "game_id": "0022601229",
+   "home": "ATL",
+   "market": {
+    "ML": {
+     "away_line": null,
+     "away_price": -169,
+     "book": "pinnacle",
+     "home_line": null,
+     "home_price": 148,
+     "ts": "2026-12-07T19:45:06Z"
+    },
+    "SPREAD": {
+     "away_line": -3.5,
+     "away_price": -114,
+     "book": "pinnacle",
+     "home_line": 3.5,
+     "home_price": 101,
+     "ts": "2026-12-07T19:45:06Z"
+    }
+   },
+   "pick": null,
+   "projection": {
+    "as_of_ts": "2026-12-08T23:00:00Z",
+    "exp_margin": -3.427061334684178,
+    "margin_sd": 18.21126700247709,
+    "model_version": "heads-1c3e6e788e",
+    "p_cover_home": 0.5015978152245923,
+    "p_home_win": 0.4041081268493205
+   },
+   "status": "SCHEDULED",
+   "tip_utc": "2026-12-09T00:00:00Z"
+  },
+  {
+   "away": "Boston Celtics",
+   "date": "2026-12-08",
+   "decision": "NOT_SCORED",
+   "game_id": "odds_api:d227a4aed470de9d15141e0e5fd3191e",
+   "home": "Atlanta Hawks",
+   "market": {
+    "ML": {
+     "away_line": null,
+     "away_price": -182,
+     "book": "betclic_fr",
+     "home_line": null,
+     "home_price": 115,
+     "ts": "2026-12-06T05:45:03Z"
+    },
+    "SPREAD": {
+     "away_line": -3.5,
+     "away_price": -110,
+     "book": "betonlineag",
+     "home_line": 3.5,
+     "home_price": -110,
+     "ts": "2026-12-06T05:45:03Z"
+    }
+   },
+   "pick": null,
+   "projection": null,
+   "status": "SCHEDULED",
+   "tip_utc": "2026-12-09T00:10:00Z"
+  },
+  {
+   "away": "SAS",
+   "date": "2026-12-08",
+   "decision": "NO_PICK",
+   "game_id": "0022601230",
+   "home": "MEM",
+   "market": {
+    "ML": {
+     "away_line": null,
+     "away_price": -290,
+     "book": "pinnacle",
+     "home_line": null,
+     "home_price": 243,
+     "ts": "2026-12-07T19:45:06Z"
+    },
+    "SPREAD": {
+     "away_line": -7.5,
+     "away_price": -104,
+     "book": "pinnacle",
+     "home_line": 7.5,
+     "home_price": -108,
+     "ts": "2026-12-07T19:45:06Z"
+    }
+   },
+   "pick": null,
+   "projection": {
+    "as_of_ts": "2026-12-09T01:30:00Z",
+    "exp_margin": -7.495231126223487,
+    "margin_sd": 18.21126700247709,
+    "model_version": "heads-1c3e6e788e",
+    "p_cover_home": 0.5001044685884484,
+    "p_home_win": 0.2927115998654175
+   },
+   "status": "SCHEDULED",
+   "tip_utc": "2026-12-09T02:30:00Z"
+  },
+  {
+   "away": "San Antonio Spurs",
+   "date": "2026-12-08",
+   "decision": "NOT_SCORED",
+   "game_id": "odds_api:c3b57d1696c9a70238a581ec77f73205",
+   "home": "Memphis Grizzlies",
+   "market": {
+    "ML": {
+     "away_line": null,
+     "away_price": -357,
+     "book": "betclic_fr",
+     "home_line": null,
+     "home_price": 203,
+     "ts": "2026-12-06T05:45:03Z"
+    },
+    "SPREAD": {
+     "away_line": -7.5,
+     "away_price": -110,
+     "book": "betrivers",
+     "home_line": 7.5,
+     "home_price": -112,
+     "ts": "2026-12-06T05:45:03Z"
+    }
+   },
+   "pick": null,
+   "projection": null,
+   "status": "SCHEDULED",
+   "tip_utc": "2026-12-09T02:40:00Z"
+  }
+ ],
+ "prev_sha256": "b21b2781582fe28c9a733b88f6d63b76cbcfeaa1ac6afd527a82fe8f2ccae062",
+ "record_ts": "2026-12-07T19:47:06Z",
+ "schema": 1
+}
