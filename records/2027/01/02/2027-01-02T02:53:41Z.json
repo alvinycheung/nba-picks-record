@@ -1,0 +1,551 @@
+{
+ "dates": [
+  "2027-01-01",
+  "2027-01-02"
+ ],
+ "decisions": {
+  "BET": "paper bet placed",
+  "NOT_SCORED": "no projection yet",
+  "NO_BET": "scored, edge found, confidence too low",
+  "NO_PICK": "scored, no head edge under the policy"
+ },
+ "games": [
+  {
+   "away": "SAS",
+   "date": "2027-01-01",
+   "decision": "NO_PICK",
+   "game_id": "0022600486",
+   "home": "WAS",
+   "market": {
+    "ML": {
+     "away_line": null,
+     "away_price": -1353,
+     "book": "pinnacle",
+     "home_line": null,
+     "home_price": 1016,
+     "ts": "2027-01-01T23:15:05Z"
+    },
+    "SPREAD": {
+     "away_line": -28.5,
+     "away_price": -116,
+     "book": "pinnacle",
+     "home_line": 28.5,
+     "home_price": -114,
+     "ts": "2027-01-02T00:30:01Z"
+    }
+   },
+   "pick": null,
+   "projection": {
+    "as_of_ts": "2027-01-01T21:00:00Z",
+    "exp_margin": -12.086072987729032,
+    "margin_sd": 18.251063885502834,
+    "model_version": "paper-048ac8dec0ea8286",
+    "p_cover_home": 0.49807725715759826,
+    "p_home_win": 0.18953954780550925
+   },
+   "status": "SCHEDULED",
+   "tip_utc": "2027-01-01T22:00:00Z"
+  },
+  {
+   "away": "ORL",
+   "date": "2027-01-01",
+   "decision": "NO_PICK",
+   "game_id": "0022600487",
+   "home": "DET",
+   "market": {
+    "ML": {
+     "away_line": null,
+     "away_price": 575,
+     "book": "pinnacle",
+     "home_line": null,
+     "home_price": -909,
+     "ts": "2027-01-02T02:30:05Z"
+    },
+    "SPREAD": {
+     "away_line": 9.5,
+     "away_price": -112,
+     "book": "pinnacle",
+     "home_line": -9.5,
+     "home_price": -112,
+     "ts": "2027-01-02T02:30:05Z"
+    }
+   },
+   "pick": null,
+   "projection": {
+    "as_of_ts": "2027-01-01T23:30:00Z",
+    "exp_margin": 6.379822524595123,
+    "margin_sd": 18.251063885502834,
+    "model_version": "paper-048ac8dec0ea8286",
+    "p_cover_home": 0.49737311041509297,
+    "p_home_win": 0.6743270289698848
+   },
+   "status": "SCHEDULED",
+   "tip_utc": "2027-01-02T00:30:00Z"
+  },
+  {
+   "away": "LAC",
+   "date": "2027-01-01",
+   "decision": "NO_PICK",
+   "game_id": "0022600488",
+   "home": "TOR",
+   "market": {
+    "ML": {
+     "away_line": null,
+     "away_price": 1043,
+     "book": "pinnacle",
+     "home_line": null,
+     "home_price": -1394,
+     "ts": "2027-01-02T02:00:00Z"
+    },
+    "SPREAD": {
+     "away_line": 21.0,
+     "away_price": -109,
+     "book": "pinnacle",
+     "home_line": -21.0,
+     "home_price": -107,
+     "ts": "2027-01-02T02:30:05Z"
+    }
+   },
+   "pick": null,
+   "projection": {
+    "as_of_ts": "2027-01-01T23:30:00Z",
+    "exp_margin": 9.524530355690255,
+    "margin_sd": 18.251063885502834,
+    "model_version": "paper-048ac8dec0ea8286",
+    "p_cover_home": 0.500536198500707,
+    "p_home_win": 0.7494953284205623
+   },
+   "status": "SCHEDULED",
+   "tip_utc": "2027-01-02T00:30:00Z"
+  },
+  {
+   "away": "PHI",
+   "date": "2027-01-01",
+   "decision": "NO_PICK",
+   "game_id": "0022600489",
+   "home": "MIL",
+   "market": {
+    "ML": {
+     "away_line": null,
+     "away_price": -431,
+     "book": "pinnacle",
+     "home_line": null,
+     "home_price": 363,
+     "ts": "2027-01-02T02:30:05Z"
+    },
+    "SPREAD": {
+     "away_line": -8.0,
+     "away_price": -109,
+     "book": "pinnacle",
+     "home_line": 8.0,
+     "home_price": -104,
+     "ts": "2027-01-02T02:30:05Z"
+    }
+   },
+   "pick": null,
+   "projection": {
+    "as_of_ts": "2027-01-02T00:00:00Z",
+    "exp_margin": -11.806682051600346,
+    "margin_sd": 18.251063885502834,
+    "model_version": "paper-048ac8dec0ea8286",
+    "p_cover_home": 0.4932966823000025,
+    "p_home_win": 0.1948412126341701
+   },
+   "status": "SCHEDULED",
+   "tip_utc": "2027-01-02T01:00:00Z"
+  },
+  {
+   "away": "DAL",
+   "date": "2027-01-01",
+   "decision": "NO_PICK",
+   "game_id": "0022600490",
+   "home": "HOU",
+   "market": {
+    "ML": {
+     "away_line": null,
+     "away_price": 252,
+     "book": "pinnacle",
+     "home_line": null,
+     "home_price": -340,
+     "ts": "2027-01-02T02:30:05Z"
+    },
+    "SPREAD": {
+     "away_line": 8.0,
+     "away_price": -113,
+     "book": "pinnacle",
+     "home_line": -8.0,
+     "home_price": -111,
+     "ts": "2027-01-02T02:30:05Z"
+    }
+   },
+   "pick": null,
+   "projection": {
+    "as_of_ts": "2027-01-02T00:30:00Z",
+    "exp_margin": 13.303608943502432,
+    "margin_sd": 18.251063885502834,
+    "model_version": "paper-048ac8dec0ea8286",
+    "p_cover_home": 0.49570725386409964,
+    "p_home_win": 0.8307304081397542
+   },
+   "status": "SCHEDULED",
+   "tip_utc": "2027-01-02T01:30:00Z"
+  },
+  {
+   "away": "BOS",
+   "date": "2027-01-01",
+   "decision": "NO_PICK",
+   "game_id": "0022600491",
+   "home": "UTA",
+   "market": {
+    "ML": {
+     "away_line": null,
+     "away_price": -322,
+     "book": "pinnacle",
+     "home_line": null,
+     "home_price": 275,
+     "ts": "2027-01-02T02:30:05Z"
+    },
+    "SPREAD": {
+     "away_line": -8.5,
+     "away_price": -108,
+     "book": "pinnacle",
+     "home_line": 8.5,
+     "home_price": -102,
+     "ts": "2027-01-02T02:30:05Z"
+    }
+   },
+   "pick": null,
+   "projection": {
+    "as_of_ts": "2027-01-02T01:30:00Z",
+    "exp_margin": -8.661727430446946,
+    "margin_sd": 18.251063885502834,
+    "model_version": "paper-048ac8dec0ea8286",
+    "p_cover_home": 0.49646491481541616,
+    "p_home_win": 0.2663222423073106
+   },
+   "status": "SCHEDULED",
+   "tip_utc": "2027-01-02T02:30:00Z"
+  },
+  {
+   "away": "CLE",
+   "date": "2027-01-02",
+   "decision": "NO_PICK",
+   "game_id": "0022600492",
+   "home": "CHA",
+   "market": {
+    "ML": {
+     "away_line": null,
+     "away_price": -140,
+     "book": "pinnacle",
+     "home_line": null,
+     "home_price": 124,
+     "ts": "2027-01-02T02:30:05Z"
+    },
+    "SPREAD": {
+     "away_line": -2.5,
+     "away_price": -107,
+     "book": "pinnacle",
+     "home_line": 2.5,
+     "home_price": -105,
+     "ts": "2027-01-02T02:30:05Z"
+    }
+   },
+   "pick": null,
+   "projection": {
+    "as_of_ts": "2027-01-02T17:00:00Z",
+    "exp_margin": -2.359705704542114,
+    "margin_sd": 18.251063885502834,
+    "model_version": "paper-048ac8dec0ea8286",
+    "p_cover_home": 0.5030666034222345,
+    "p_home_win": 0.43721801456425347
+   },
+   "status": "SCHEDULED",
+   "tip_utc": "2027-01-02T18:00:00Z"
+  },
+  {
+   "away": "NYK",
+   "date": "2027-01-02",
+   "decision": "NO_PICK",
+   "game_id": "0022600493",
+   "home": "DEN",
+   "market": {
+    "ML": {
+     "away_line": null,
+     "away_price": 159,
+     "book": "pinnacle",
+     "home_line": null,
+     "home_price": -181,
+     "ts": "2027-01-02T02:30:05Z"
+    },
+    "SPREAD": {
+     "away_line": 5.0,
+     "away_price": -110,
+     "book": "pinnacle",
+     "home_line": -5.0,
+     "home_price": -102,
+     "ts": "2027-01-02T02:30:05Z"
+    }
+   },
+   "pick": null,
+   "projection": {
+    "as_of_ts": "2027-01-02T21:00:00Z",
+    "exp_margin": 4.446943991210996,
+    "margin_sd": 18.251063885502834,
+    "model_version": "paper-048ac8dec0ea8286",
+    "p_cover_home": 0.4988402727941535,
+    "p_home_win": 0.6232150519992828
+   },
+   "status": "SCHEDULED",
+   "tip_utc": "2027-01-02T22:00:00Z"
+  },
+  {
+   "away": "MIN",
+   "date": "2027-01-02",
+   "decision": "NO_PICK",
+   "game_id": "0022600494",
+   "home": "IND",
+   "market": {
+    "ML": {
+     "away_line": null,
+     "away_price": -147,
+     "book": "pinnacle",
+     "home_line": null,
+     "home_price": 130,
+     "ts": "2027-01-02T02:30:05Z"
+    },
+    "SPREAD": {
+     "away_line": -3.0,
+     "away_price": -107,
+     "book": "pinnacle",
+     "home_line": 3.0,
+     "home_price": -105,
+     "ts": "2027-01-02T02:30:05Z"
+    }
+   },
+   "pick": null,
+   "projection": {
+    "as_of_ts": "2027-01-02T23:00:00Z",
+    "exp_margin": -2.328315415000279,
+    "margin_sd": 18.251063885502834,
+    "model_version": "paper-048ac8dec0ea8286",
+    "p_cover_home": 0.5037527253295904,
+    "p_home_win": 0.43692750420222926
+   },
+   "status": "SCHEDULED",
+   "tip_utc": "2027-01-03T00:00:00Z"
+  },
+  {
+   "away": "MIA",
+   "date": "2027-01-02",
+   "decision": "NO_PICK",
+   "game_id": "0022600495",
+   "home": "NOP",
+   "market": {
+    "ML": {
+     "away_line": null,
+     "away_price": -223,
+     "book": "pinnacle",
+     "home_line": null,
+     "home_price": 192,
+     "ts": "2027-01-02T02:30:05Z"
+    },
+    "SPREAD": {
+     "away_line": -6.0,
+     "away_price": -104,
+     "book": "pinnacle",
+     "home_line": 6.0,
+     "home_price": -108,
+     "ts": "2027-01-02T02:30:05Z"
+    }
+   },
+   "pick": null,
+   "projection": {
+    "as_of_ts": "2027-01-02T23:00:00Z",
+    "exp_margin": -5.933531717824532,
+    "margin_sd": 18.251063885502834,
+    "model_version": "paper-048ac8dec0ea8286",
+    "p_cover_home": 0.5014848051760828,
+    "p_home_win": 0.3335404231032063
+   },
+   "status": "SCHEDULED",
+   "tip_utc": "2027-01-03T00:00:00Z"
+  },
+  {
+   "away": "DAL",
+   "date": "2027-01-02",
+   "decision": "NO_PICK",
+   "game_id": "0022600496",
+   "home": "ATL",
+   "market": {
+    "ML": null,
+    "SPREAD": null
+   },
+   "pick": null,
+   "projection": {
+    "as_of_ts": "2027-01-02T23:30:00Z",
+    "exp_margin": 0.7073440621308311,
+    "margin_sd": 18.251063885502834,
+    "model_version": "paper-048ac8dec0ea8286",
+    "p_cover_home": null,
+    "p_home_win": 0.5134722212961266
+   },
+   "status": "SCHEDULED",
+   "tip_utc": "2027-01-03T00:30:00Z"
+  },
+  {
+   "away": "LAL",
+   "date": "2027-01-02",
+   "decision": "NO_PICK",
+   "game_id": "0022600497",
+   "home": "CHI",
+   "market": {
+    "ML": {
+     "away_line": null,
+     "away_price": -261,
+     "book": "pinnacle",
+     "home_line": null,
+     "home_price": 221,
+     "ts": "2027-01-02T02:30:05Z"
+    },
+    "SPREAD": {
+     "away_line": -7.0,
+     "away_price": -104,
+     "book": "pinnacle",
+     "home_line": 7.0,
+     "home_price": -108,
+     "ts": "2027-01-02T02:30:05Z"
+    }
+   },
+   "pick": null,
+   "projection": {
+    "as_of_ts": "2027-01-03T00:00:00Z",
+    "exp_margin": -7.168059990971095,
+    "margin_sd": 18.251063885502834,
+    "model_version": "paper-048ac8dec0ea8286",
+    "p_cover_home": 0.49624583087716356,
+    "p_home_win": 0.30393075996284724
+   },
+   "status": "SCHEDULED",
+   "tip_utc": "2027-01-03T01:00:00Z"
+  },
+  {
+   "away": "UTA",
+   "date": "2027-01-02",
+   "decision": "NO_PICK",
+   "game_id": "0022600498",
+   "home": "OKC",
+   "market": {
+    "ML": null,
+    "SPREAD": null
+   },
+   "pick": null,
+   "projection": {
+    "as_of_ts": "2027-01-03T00:00:00Z",
+    "exp_margin": 2.2853389359303486,
+    "margin_sd": 18.251063885502834,
+    "model_version": "paper-048ac8dec0ea8286",
+    "p_cover_home": null,
+    "p_home_win": 0.549931131062101
+   },
+   "status": "SCHEDULED",
+   "tip_utc": "2027-01-03T01:00:00Z"
+  },
+  {
+   "away": "BKN",
+   "date": "2027-01-02",
+   "decision": "NO_PICK",
+   "game_id": "0022600499",
+   "home": "GSW",
+   "market": {
+    "ML": {
+     "away_line": null,
+     "away_price": 287,
+     "book": "pinnacle",
+     "home_line": null,
+     "home_price": -350,
+     "ts": "2027-01-02T02:30:05Z"
+    },
+    "SPREAD": {
+     "away_line": 8.5,
+     "away_price": -101,
+     "book": "pinnacle",
+     "home_line": -8.5,
+     "home_price": -111,
+     "ts": "2027-01-02T02:30:05Z"
+    }
+   },
+   "pick": null,
+   "projection": {
+    "as_of_ts": "2027-01-03T00:30:00Z",
+    "exp_margin": 8.607937844986814,
+    "margin_sd": 18.251063885502834,
+    "model_version": "paper-048ac8dec0ea8286",
+    "p_cover_home": 0.5023593539135472,
+    "p_home_win": 0.7289400580086662
+   },
+   "status": "SCHEDULED",
+   "tip_utc": "2027-01-03T01:30:00Z"
+  },
+  {
+   "away": "SAC",
+   "date": "2027-01-02",
+   "decision": "NO_PICK",
+   "game_id": "0022600500",
+   "home": "PHX",
+   "market": {
+    "ML": {
+     "away_line": null,
+     "away_price": 484,
+     "book": "pinnacle",
+     "home_line": null,
+     "home_price": -655,
+     "ts": "2027-01-02T02:30:05Z"
+    },
+    "SPREAD": {
+     "away_line": 13.0,
+     "away_price": -107,
+     "book": "pinnacle",
+     "home_line": -13.0,
+     "home_price": -105,
+     "ts": "2027-01-02T02:30:05Z"
+    }
+   },
+   "pick": null,
+   "projection": {
+    "as_of_ts": "2027-01-03T01:00:00Z",
+    "exp_margin": 13.250836977141686,
+    "margin_sd": 18.251063885502834,
+    "model_version": "paper-048ac8dec0ea8286",
+    "p_cover_home": 0.505603159973263,
+    "p_home_win": 0.828513340546027
+   },
+   "status": "SCHEDULED",
+   "tip_utc": "2027-01-03T02:00:00Z"
+  },
+  {
+   "away": "BOS",
+   "date": "2027-01-02",
+   "decision": "NO_PICK",
+   "game_id": "0022600501",
+   "home": "POR",
+   "market": {
+    "ML": null,
+    "SPREAD": null
+   },
+   "pick": null,
+   "projection": {
+    "as_of_ts": "2027-01-03T02:00:00Z",
+    "exp_margin": -0.5714776555669905,
+    "margin_sd": 18.251063885502834,
+    "model_version": "paper-048ac8dec0ea8286",
+    "p_cover_home": null,
+    "p_home_win": 0.489229460397847
+   },
+   "status": "SCHEDULED",
+   "tip_utc": "2027-01-03T03:00:00Z"
+  }
+ ],
+ "prev_sha256": "6583d7a35642304309c9720e30fe77bc0dc32269aba7a22d70345f41220c0e5f",
+ "record_ts": "2027-01-02T02:53:41Z",
+ "schema": 1
+}
